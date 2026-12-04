@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prabhu Residence | 3D Two-Floor Home</title>
+<meta name="description" content="Interactive 3D two-floor home: explore every room, switch day and night, cut away the roof, and walk through.">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="loading">Building the house...</div>
+<header id="top">
+  <div class="brand"><b>Prabhu Residence</b><span>Two-floor home, 3D</span></div>
+  <div class="row">
+    <button id="btnDay" class="on">Day</button>
+    <button id="btnNight">Night</button>
+    <select id="cut" title="Cutaway">
+      <option value="full">Full house</option>
+      <option value="roof">Remove roof</option>
+      <option value="ground">Ground floor only</option>
+    </select>
+    <button id="btnLights">Lights</button>
+    <button id="btnTour">Auto tour</button>
+    <button id="btnWalk">Walk inside</button>
+  </div>
+</header>
+<aside id="rooms">
+  <h3>Rooms</h3>
+  <div id="roomList"></div>
+  <h3>Home features</h3>
+  <ul id="features"></ul>
+</aside>
+<div id="label"></div>
+<div id="hint">Drag to orbit, scroll to zoom, right-drag to pan. Click a room to fly there.</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
